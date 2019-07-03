@@ -1,1 +1,1 @@
-.
+This repository contains multiple prototypes of license editors. Editors which enable the user to create ODRL-licenses. One editor is generally applicable for any use case while the other one is specialized for the HPI Schul-Cloud.
